@@ -16,21 +16,20 @@ framework = arduino
 monitor_speed = 115200
 
 build_flags = 
-    -I ssd1306_full_driver
-    -I ssd1306_full_driver/fonts
+    -I ssd1306_full_driver/src
+    -I ssd1306_full_driver/src/fonts
 
 src_filter = 
-    +<ssd1306_full_driver/*.cpp>
-    +<ssd1306_full_driver/example/main.cpp>
+    +<ssd1306_full_driver/src/*.cpp>
+    +<ssd1306_full_driver/examples/main/main.ino>
 ```
 
 ### For Arduino IDE
 
-1. Copy all `.hpp` and `.cpp` files (except example files) to your Arduino sketch folder
+1. Install this folder as an Arduino library (Sketch > Include Library > Add .ZIP Library)
 2. Include in your sketch:
 ```cpp
-#include "arduino_i2c.hpp"
-#include "ssd1306_display.hpp"
+#include <SSD1306_I2C_OLED.h>
 ```
 
 ### VS Code IntelliSense Configuration
@@ -66,11 +65,11 @@ If you want to fix the IntelliSense warnings in VS Code, create/update `.vscode/
 To verify your setup:
 
 1. Compile the simple example first:
-   - Copy `example/simple.cpp` content to your main file
+    - Open `examples/simple/simple.ino`
    - Verify it compiles without errors
 
 2. Then try the full demo:
-   - Copy `example/main.cpp` content
+    - Open `examples/main/main.ino`
    - Test all features
 
 ## Troubleshooting
@@ -90,5 +89,5 @@ To verify your setup:
 4. Check power supply (3.3V or 5V depending on module)
 
 ### Compilation errors
-- Ensure all `.cpp` files are in the compilation path
-- Check that all headers are properly included
+- Ensure `src/*.cpp` files are in the compilation path
+- Use `<SSD1306_I2C_OLED.h>` from examples for include pattern

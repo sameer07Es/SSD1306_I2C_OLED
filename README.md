@@ -187,7 +187,7 @@ void loop() {
 
 #### UI Icon Rendering
 - `void drawNokiaIcon(int16_t x, int16_t y, NokiaIcon icon, bool color=true)`
-- Built-in icons: `ICON_SIGNAL`, `ICON_BATTERY`, `ICON_MESSAGE`, `ICON_PHONE`, `ICON_HEART`, `ICON_BELL`, `ICON_CLOCK`, `ICON_PILL`, `ICON_CHECK`, `ICON_ALERT`, `ICON_HOME`, `ICON_SETTINGS`, `ICON_WIFI`, `ICON_DOCTOR`
+- Built-in icons: `ICON_SIGNAL`, `ICON_BATTERY`, `ICON_MESSAGE`, `ICON_PHONE`, `ICON_HEART`, `ICON_BELL`, `ICON_CLOCK`, `ICON_PILL`, `ICON_CHECK`, `ICON_ALERT`, `ICON_HOME`, `ICON_SETTINGS`, `ICON_WIFI`, `ICON_DOCTOR`, `ICON_CALENDAR`, `ICON_WATER`, `ICON_LOCK`, `ICON_UNLOCK`, `ICON_THERMOMETER`, `ICON_BLUETOOTH`, `ICON_STETHOSCOPE`, `ICON_SYRINGE`, `ICON_MAIL`, `ICON_STAR`, `ICON_POWER`, `ICON_USB`, `ICON_LOCATION`, `ICON_LIGHT`, `ICON_OHM`, `ICON_PI`, `ICON_SIGMA`, `ICON_INFINITY`
 
 ## Examples
 
@@ -195,7 +195,7 @@ void loop() {
 - `examples/main` - full graphics + scrolling showcase
 - `examples/menu_scroll` - button-based menu navigation
 - `examples/medicine_reminder_ui` - smart medicine UI flow
-- `examples/ui_icon_gallery` - all UI icons showcase
+- `examples/ui_icon_gallery` - animated icon gallery (bouncing icons + highlight)
 - `examples/ui_dashboard_basic` - basic embedded dashboard layout
 
 ### Drawing Shapes

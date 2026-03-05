@@ -20,7 +20,7 @@ This document certifies that the SSD1306 driver implementation fully complies wi
 **Verification**:
 ```bash
 # Search library files for forbidden calls
-grep -r "Wire.begin\|Wire.setClock" *.cpp *.hpp
+grep -r "Wire.begin\|Wire.setClock" src/*.cpp src/*.hpp
 # Result: No matches in library files
 ```
 
@@ -115,21 +115,22 @@ transport.sendCommand(0x00); // Horizontal addressing
 **Implementation**:
 ```
 ssd1306_full_driver/
-├── ssd1306_types.hpp         ✓ Present
-├── ssd1306_config.hpp        ✓ Present
-├── i2c_interface.hpp         ✓ Present
-├── arduino_i2c.hpp           ✓ Present (header-only)
-├── ssd1306_transport.hpp     ✓ Present
-├── ssd1306_transport.cpp     ✓ Present
-├── ssd1306_core.hpp          ✓ Present
-├── ssd1306_core.cpp          ✓ Present
-├── ssd1306_buffer.hpp        ✓ Present
-├── ssd1306_buffer.cpp        ✓ Present
-├── ssd1306_display.hpp       ✓ Present
-├── ssd1306_display.cpp       ✓ Present
-└── fonts/
-    ├── font.hpp              ✓ Present
-    └── font5x8.hpp           ✓ Present
+├── src/
+│   ├── ssd1306_types.hpp         ✓ Present
+│   ├── ssd1306_config.hpp        ✓ Present
+│   ├── i2c_interface.hpp         ✓ Present
+│   ├── arduino_i2c.hpp           ✓ Present (header-only)
+│   ├── ssd1306_transport.hpp     ✓ Present
+│   ├── ssd1306_transport.cpp     ✓ Present
+│   ├── ssd1306_core.hpp          ✓ Present
+│   ├── ssd1306_core.cpp          ✓ Present
+│   ├── ssd1306_buffer.hpp        ✓ Present
+│   ├── ssd1306_buffer.cpp        ✓ Present
+│   ├── ssd1306_display.hpp       ✓ Present
+│   ├── ssd1306_display.cpp       ✓ Present
+│   └── fonts/
+│       ├── font.hpp              ✓ Present
+│       └── font5x8.hpp           ✓ Present
 ```
 
 ---
@@ -160,7 +161,7 @@ ssd1306_full_driver/
 **Specification Requirement**:
 > Must match datasheet order
 
-**Implementation** (`ssd1306_core.cpp`):
+**Implementation** (`src/ssd1306_core.cpp`):
 ```cpp
 0xAE        // Display off                    ✓
 0x20 0x00   // Memory mode (horizontal)        ✓

@@ -4,7 +4,7 @@
 
 ### For Users Getting Started
 1. **[README.md](README.md)** - Start here! User guide and API reference
-2. **[example/simple.cpp](example/simple.cpp)** - Simple "Hello World" example
+2. **[examples/simple/simple.ino](examples/simple/simple.ino)** - Simple "Hello World" example
 3. **[SETUP.md](SETUP.md)** - Compilation and configuration guide
 
 ### For Understanding the Architecture
@@ -13,9 +13,12 @@
 3. **[IMPLEMENTATION_COMPLETE.md](IMPLEMENTATION_COMPLETE.md)** - Implementation summary
 
 ### Examples
-1. **[example/simple.cpp](example/simple.cpp)** - Basic usage
-2. **[example/main.cpp](example/main.cpp)** - Comprehensive feature demo
-3. **[example/menu_scroll.cpp](example/menu_scroll.cpp)** - Menu scrolling UI
+1. **[examples/simple/simple.ino](examples/simple/simple.ino)** - Basic usage
+2. **[examples/main/main.ino](examples/main/main.ino)** - Comprehensive feature demo
+3. **[examples/menu_scroll/menu_scroll.ino](examples/menu_scroll/menu_scroll.ino)** - Menu scrolling UI
+4. **[examples/medicine_reminder_ui/medicine_reminder_ui.ino](examples/medicine_reminder_ui/medicine_reminder_ui.ino)** - Smart medicine reminder UI
+5. **[examples/ui_icon_gallery/ui_icon_gallery.ino](examples/ui_icon_gallery/ui_icon_gallery.ino)** - Animated icon gallery
+6. **[examples/ui_dashboard_basic/ui_dashboard_basic.ino](examples/ui_dashboard_basic/ui_dashboard_basic.ino)** - Dashboard UI cards
 
 ---
 
@@ -74,7 +77,7 @@
 
 ### Path 1: "I just want to use it"
 1. Read [README.md](README.md) - Features section
-2. Copy [example/simple.cpp](example/simple.cpp)
+2. Copy [examples/simple/simple.ino](examples/simple/simple.ino)
 3. Modify pins and I²C address for your hardware
 4. Compile and run!
 
@@ -94,7 +97,7 @@
 1. Check [SETUP.md](SETUP.md) - Troubleshooting section
 2. Verify I²C configuration (most common issue)
 3. Check hardware connections
-4. Review [example/simple.cpp](example/simple.cpp) for correct pattern
+4. Review [examples/simple/simple.ino](examples/simple/simple.ino) for correct pattern
 
 ---
 
@@ -158,17 +161,19 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) Sections on Scrolling.
 ### Core Library Files
 ```
 ssd1306_full_driver/
-├── ssd1306_config.hpp         ← Configuration constants
-├── ssd1306_types.hpp          ← Type definitions
-├── i2c_interface.hpp          ← I²C abstraction
-├── arduino_i2c.hpp            ← Arduino implementation
-├── ssd1306_transport.[h/cpp]  ← Transport layer
-├── ssd1306_core.[h/cpp]       ← Controller layer
-├── ssd1306_buffer.[h/cpp]     ← Framebuffer + graphics
-├── ssd1306_display.[h/cpp]    ← User API
-└── fonts/
-    ├── font.hpp               ← Font structure
-    └── font5x8.hpp            ← 5×8 ASCII font
+├── src/
+│   ├── SSD1306_I2C_OLED.h     ← Main library include
+│   ├── ssd1306_config.hpp      ← Configuration constants
+│   ├── ssd1306_types.hpp       ← Type definitions
+│   ├── i2c_interface.hpp       ← I²C abstraction
+│   ├── arduino_i2c.hpp         ← Arduino implementation
+│   ├── ssd1306_transport.[h/cpp]
+│   ├── ssd1306_core.[h/cpp]
+│   ├── ssd1306_buffer.[h/cpp]
+│   ├── ssd1306_display.[h/cpp]
+│   └── fonts/
+│       ├── font.hpp
+│       └── font5x8.hpp
 ```
 
 ### Documentation Files
@@ -183,10 +188,13 @@ ssd1306_full_driver/
 
 ### Example Files
 ```
-└── example/
-    ├── simple.cpp             ← Basic usage
-    ├── main.cpp               ← Feature showcase
-    └── menu_scroll.cpp        ← Menu UI demo
+└── examples/
+       ├── simple/simple.ino                    ← Basic usage
+       ├── main/main.ino                        ← Feature showcase
+       ├── menu_scroll/menu_scroll.ino          ← Menu UI demo
+       ├── medicine_reminder_ui/medicine_reminder_ui.ino
+       ├── ui_icon_gallery/ui_icon_gallery.ino  ← Animated icon gallery
+       └── ui_dashboard_basic/ui_dashboard_basic.ino
 ```
 
 ---
@@ -195,15 +203,15 @@ ssd1306_full_driver/
 
 ### "How do I initialize the display?"
 → [README.md](README.md) - Quick Start section  
-→ [example/simple.cpp](example/simple.cpp) - Complete example
+→ [examples/simple/simple.ino](examples/simple/simple.ino) - Complete example
 
 ### "What graphics functions are available?"
 → [README.md](README.md) - API Reference section  
-→ [ssd1306_buffer.hpp](ssd1306_buffer.hpp) - Function declarations
+→ [src/ssd1306_buffer.hpp](src/ssd1306_buffer.hpp) - Function declarations
 
 ### "How does vertical scrolling work?"
 → [ARCHITECTURE.md](ARCHITECTURE.md) - Vertical Scrolling section  
-→ [ssd1306_display.cpp](ssd1306_display.cpp) - Implementation
+→ [src/ssd1306_display.cpp](src/ssd1306_display.cpp) - Implementation
 
 ### "Why can't I call Wire.setClock() in setup()?"
 → You can! That's YOUR job. The library never touches it.  
@@ -219,8 +227,8 @@ ssd1306_full_driver/
 → [ARCHITECTURE.md](ARCHITECTURE.md) - Performance section
 
 ### "How do I add another font?"
-→ [fonts/font5x8.hpp](fonts/font5x8.hpp) - Example format  
-→ [fonts/font.hpp](fonts/font.hpp) - Structure definition
+→ [src/fonts/font5x8.hpp](src/fonts/font5x8.hpp) - Example format  
+→ [src/fonts/font.hpp](src/fonts/font.hpp) - Structure definition
 
 ---
 
@@ -278,13 +286,13 @@ display.update();
 
 ### Beginner
 1. Read [README.md](README.md) features
-2. Try [example/simple.cpp](example/simple.cpp)
+2. Try [examples/simple/simple.ino](examples/simple/simple.ino)
 3. Experiment with graphics functions
 
 ### Intermediate
 1. Study [ARCHITECTURE.md](ARCHITECTURE.md)
 2. Understand layer separation
-3. Try [example/main.cpp](example/main.cpp)
+3. Try [examples/main/main.ino](examples/main/main.ino)
 4. Build custom UI with scrolling
 
 ### Advanced
@@ -297,15 +305,15 @@ display.update();
 
 ## 📊 Project Statistics
 
-- **Total Files**: 23 (12 source + 8 docs + 3 examples)
-- **Lines of Code**: ~1,500 (excluding examples)
-- **Documentation Pages**: 8 comprehensive documents
-- **Example Applications**: 3 working examples
+- **Core Source Files**: 12 (`src/*.hpp` + `src/*.cpp`)
+- **Documentation Pages**: 6 root markdown guides
+- **Example Applications**: 6 Arduino `.ino` examples
+- **UI Icons**: 32 built-in 8x8 symbols (system + medical + math)
 - **Compliance Level**: 100%
 - **Production Ready**: Yes
 
 ---
 
-**Last Updated**: March 3, 2026  
-**Version**: 1.0 - Complete Implementation  
+**Last Updated**: March 5, 2026  
+**Version**: 1.1.0 - UI icon and examples expansion  
 **Status**: Production Ready ✅
