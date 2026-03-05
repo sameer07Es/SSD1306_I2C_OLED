@@ -58,23 +58,25 @@ A production-quality, modular SSD1306 OLED driver with strict architectural sepa
 
 ```
 ssd1306_full_driver/
-├── arduino_i2c.hpp          # Arduino I2C implementation
-├── i2c_interface.hpp        # I2C interface abstraction
-├── ssd1306_types.hpp        # Type definitions
-├── ssd1306_transport.hpp    # Transport layer header
-├── ssd1306_transport.cpp    # Transport layer implementation
-├── ssd1306_core.hpp         # Core functionality header
-├── ssd1306_core.cpp         # Core functionality implementation
-├── ssd1306_buffer.hpp       # Buffer with graphics header
-├── ssd1306_buffer.cpp       # Buffer with graphics implementation
-├── ssd1306_display.hpp      # High-level display API header
-├── ssd1306_display.cpp      # High-level display API implementation
-├── fonts/
-│   ├── font.hpp             # Font structure definition
-│   └── font5x8.hpp          # 5x8 pixel font data
-└── example/
-    ├── main.cpp             # Comprehensive demo
-    └── simple.cpp           # Simple getting started example
+├── src/
+│   ├── SSD1306_I2C_OLED.h   # Main library include
+│   ├── arduino_i2c.hpp      # Arduino I2C implementation
+│   ├── i2c_interface.hpp    # I2C interface abstraction
+│   ├── ssd1306_types.hpp    # Type definitions
+│   ├── ssd1306_transport.hpp/cpp
+│   ├── ssd1306_core.hpp/cpp
+│   ├── ssd1306_buffer.hpp/cpp
+│   ├── ssd1306_display.hpp/cpp
+│   └── fonts/
+│       ├── font.hpp
+│       └── font5x8.hpp
+└── examples/
+    ├── simple/simple.ino
+    ├── main/main.ino
+    ├── menu_scroll/menu_scroll.ino
+    ├── medicine_reminder_ui/medicine_reminder_ui.ino
+    ├── ui_icon_gallery/ui_icon_gallery.ino
+    └── ui_dashboard_basic/ui_dashboard_basic.ino
 ```
 
 ## Quick Start
@@ -84,8 +86,7 @@ ssd1306_full_driver/
 ```cpp
 #include <Arduino.h>
 #include <Wire.h>
-#include "arduino_i2c.hpp"
-#include "ssd1306_display.hpp"
+#include <SSD1306_I2C_OLED.h>
 
 #define SDA_PIN 21
 #define SCL_PIN 22
@@ -184,7 +185,18 @@ void loop() {
 - `void drawChar(int16_t x, int16_t y, char c, bool color)` - Draw single character
 - `void drawString(int16_t x, int16_t y, const char* str, bool color)` - Draw string
 
+#### UI Icon Rendering
+- `void drawNokiaIcon(int16_t x, int16_t y, NokiaIcon icon, bool color=true)`
+- Built-in icons: `ICON_SIGNAL`, `ICON_BATTERY`, `ICON_MESSAGE`, `ICON_PHONE`, `ICON_HEART`, `ICON_BELL`, `ICON_CLOCK`, `ICON_PILL`, `ICON_CHECK`, `ICON_ALERT`, `ICON_HOME`, `ICON_SETTINGS`, `ICON_WIFI`, `ICON_DOCTOR`
+
 ## Examples
+
+- `examples/simple` - minimal setup and text draw
+- `examples/main` - full graphics + scrolling showcase
+- `examples/menu_scroll` - button-based menu navigation
+- `examples/medicine_reminder_ui` - smart medicine UI flow
+- `examples/ui_icon_gallery` - all UI icons showcase
+- `examples/ui_dashboard_basic` - basic embedded dashboard layout
 
 ### Drawing Shapes
 

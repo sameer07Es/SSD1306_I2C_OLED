@@ -1,11 +1,6 @@
 #include <Arduino.h>
 #include <Wire.h>
-
-#include "../arduino_i2c.hpp"
-#include "../ssd1306_transport.hpp"
-#include "../ssd1306_core.hpp"
-#include "../ssd1306_buffer.hpp"
-#include "../ssd1306_display.hpp"
+#include <SSD1306_I2C_OLED.h>
 
 #define SDA_PIN 21
 #define SCL_PIN 22

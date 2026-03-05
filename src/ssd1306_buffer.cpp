@@ -56,6 +56,303 @@ constexpr uint8_t NOKIA_HEART[8] = {
     0b00111100,
     0b00011000
 };
+
+constexpr uint8_t NOKIA_BELL[8] = {
+    0b00011000,
+    0b00111100,
+    0b00111100,
+    0b00111100,
+    0b01111110,
+    0b00011000,
+    0b00000000,
+    0b00011000
+};
+
+constexpr uint8_t NOKIA_CLOCK[8] = {
+    0b00111100,
+    0b01000010,
+    0b10011001,
+    0b10100001,
+    0b10100001,
+    0b10011101,
+    0b01000010,
+    0b00111100
+};
+
+constexpr uint8_t NOKIA_PILL[8] = {
+    0b00011110,
+    0b00111111,
+    0b01111011,
+    0b01110001,
+    0b10001110,
+    0b11011110,
+    0b11111100,
+    0b01111000
+};
+
+constexpr uint8_t NOKIA_CHECK[8] = {
+    0b00000000,
+    0b00000001,
+    0b00000011,
+    0b10000110,
+    0b11001100,
+    0b01111000,
+    0b00110000,
+    0b00000000
+};
+
+constexpr uint8_t NOKIA_ALERT[8] = {
+    0b00011000,
+    0b00111100,
+    0b00111100,
+    0b00111100,
+    0b00111100,
+    0b00011000,
+    0b00000000,
+    0b00011000
+};
+
+constexpr uint8_t NOKIA_HOME[8] = {
+    0b00011000,
+    0b00111100,
+    0b01111110,
+    0b11011011,
+    0b11000011,
+    0b11000011,
+    0b11111111,
+    0b00000000
+};
+
+constexpr uint8_t NOKIA_SETTINGS[8] = {
+    0b00111100,
+    0b01011010,
+    0b10100101,
+    0b10100101,
+    0b10100101,
+    0b10100101,
+    0b01011010,
+    0b00111100
+};
+
+constexpr uint8_t NOKIA_WIFI[8] = {
+    0b00000000,
+    0b00111100,
+    0b01100110,
+    0b00000000,
+    0b00011000,
+    0b00100100,
+    0b00000000,
+    0b00011000
+};
+
+constexpr uint8_t NOKIA_DOCTOR[8] = {
+    0b00111100,
+    0b01000010,
+    0b10100101,
+    0b10011001,
+    0b10111101,
+    0b01000010,
+    0b00100100,
+    0b01100110
+};
+
+constexpr uint8_t NOKIA_CALENDAR[8] = {
+    0b01111110,
+    0b01000010,
+    0b01111110,
+    0b01011010,
+    0b01011010,
+    0b01000010,
+    0b01111110,
+    0b00000000
+};
+
+constexpr uint8_t NOKIA_WATER[8] = {
+    0b00011000,
+    0b00111100,
+    0b00111100,
+    0b01111110,
+    0b01111110,
+    0b01111110,
+    0b00111100,
+    0b00011000
+};
+
+constexpr uint8_t NOKIA_LOCK[8] = {
+    0b00111100,
+    0b01100110,
+    0b01100000,
+    0b11111110,
+    0b11011010,
+    0b11011010,
+    0b11111110,
+    0b00000000
+};
+
+constexpr uint8_t NOKIA_UNLOCK[8] = {
+    0b00011110,
+    0b00110011,
+    0b00000011,
+    0b01111111,
+    0b01101101,
+    0b01101101,
+    0b01111111,
+    0b00000000
+};
+
+constexpr uint8_t NOKIA_THERMOMETER[8] = {
+    0b00011000,
+    0b00111100,
+    0b00100100,
+    0b00100100,
+    0b00100100,
+    0b00111100,
+    0b01111110,
+    0b00111100
+};
+
+constexpr uint8_t NOKIA_BLUETOOTH[8] = {
+    0b00011000,
+    0b00110000,
+    0b01111100,
+    0b00110110,
+    0b00110110,
+    0b01111100,
+    0b00110000,
+    0b00011000
+};
+
+constexpr uint8_t NOKIA_STETHOSCOPE[8] = {
+    0b01100110,
+    0b01100110,
+    0b00111100,
+    0b00011000,
+    0b00011000,
+    0b00111100,
+    0b01100110,
+    0b00100100
+};
+
+constexpr uint8_t NOKIA_SYRINGE[8] = {
+    0b00000010,
+    0b00000110,
+    0b01111100,
+    0b11111110,
+    0b01111100,
+    0b00110000,
+    0b00010000,
+    0b00001000
+};
+
+constexpr uint8_t NOKIA_MAIL[8] = {
+    0b00000000,
+    0b01111110,
+    0b01000010,
+    0b01100110,
+    0b01011010,
+    0b01000010,
+    0b01111110,
+    0b00000000
+};
+
+constexpr uint8_t NOKIA_STAR[8] = {
+    0b00011000,
+    0b10011001,
+    0b01011010,
+    0b00111100,
+    0b00111100,
+    0b01011010,
+    0b10011001,
+    0b00011000
+};
+
+constexpr uint8_t NOKIA_POWER[8] = {
+    0b00011000,
+    0b00011000,
+    0b00011000,
+    0b01000010,
+    0b10000001,
+    0b10000001,
+    0b01000010,
+    0b00111100
+};
+
+constexpr uint8_t NOKIA_USB[8] = {
+    0b00011000,
+    0b00011000,
+    0b00111100,
+    0b01111110,
+    0b00011000,
+    0b00111100,
+    0b01011010,
+    0b10000001
+};
+
+constexpr uint8_t NOKIA_LOCATION[8] = {
+    0b00011000,
+    0b00111100,
+    0b01111110,
+    0b01111110,
+    0b00111100,
+    0b00011000,
+    0b00011000,
+    0b00010000
+};
+
+constexpr uint8_t NOKIA_LIGHT[8] = {
+    0b00011000,
+    0b00111100,
+    0b00111100,
+    0b00111100,
+    0b00111100,
+    0b00011000,
+    0b00111100,
+    0b00011000
+};
+
+constexpr uint8_t NOKIA_OHM[8] = {
+    0b00111100,
+    0b01000010,
+    0b10000001,
+    0b10000001,
+    0b10000001,
+    0b01011010,
+    0b11111111,
+    0b00000000
+};
+
+constexpr uint8_t NOKIA_PI[8] = {
+    0b11111111,
+    0b00100100,
+    0b00100100,
+    0b00100100,
+    0b00100100,
+    0b00100100,
+    0b00111100,
+    0b00000000
+};
+
+constexpr uint8_t NOKIA_SIGMA[8] = {
+    0b01111110,
+    0b01100000,
+    0b00110000,
+    0b00011000,
+    0b00110000,
+    0b01100000,
+    0b01111110,
+    0b00000000
+};
+
+constexpr uint8_t NOKIA_INFINITY[8] = {
+    0b00000000,
+    0b01100110,
+    0b10011001,
+    0b10011001,
+    0b01100110,
+    0b10011001,
+    0b10011001,
+    0b01100110
+};
 }
 
 // Bresenham's line algorithm
@@ -287,6 +584,87 @@ void SSD1306_Buffer::drawNokiaIcon(int16_t x, int16_t y, NokiaIcon icon, bool co
             break;
         case ICON_HEART:
             drawBitmap8x8(x, y, NOKIA_HEART, color);
+            break;
+        case ICON_BELL:
+            drawBitmap8x8(x, y, NOKIA_BELL, color);
+            break;
+        case ICON_CLOCK:
+            drawBitmap8x8(x, y, NOKIA_CLOCK, color);
+            break;
+        case ICON_PILL:
+            drawBitmap8x8(x, y, NOKIA_PILL, color);
+            break;
+        case ICON_CHECK:
+            drawBitmap8x8(x, y, NOKIA_CHECK, color);
+            break;
+        case ICON_ALERT:
+            drawBitmap8x8(x, y, NOKIA_ALERT, color);
+            break;
+        case ICON_HOME:
+            drawBitmap8x8(x, y, NOKIA_HOME, color);
+            break;
+        case ICON_SETTINGS:
+            drawBitmap8x8(x, y, NOKIA_SETTINGS, color);
+            break;
+        case ICON_WIFI:
+            drawBitmap8x8(x, y, NOKIA_WIFI, color);
+            break;
+        case ICON_DOCTOR:
+            drawBitmap8x8(x, y, NOKIA_DOCTOR, color);
+            break;
+        case ICON_CALENDAR:
+            drawBitmap8x8(x, y, NOKIA_CALENDAR, color);
+            break;
+        case ICON_WATER:
+            drawBitmap8x8(x, y, NOKIA_WATER, color);
+            break;
+        case ICON_LOCK:
+            drawBitmap8x8(x, y, NOKIA_LOCK, color);
+            break;
+        case ICON_UNLOCK:
+            drawBitmap8x8(x, y, NOKIA_UNLOCK, color);
+            break;
+        case ICON_THERMOMETER:
+            drawBitmap8x8(x, y, NOKIA_THERMOMETER, color);
+            break;
+        case ICON_BLUETOOTH:
+            drawBitmap8x8(x, y, NOKIA_BLUETOOTH, color);
+            break;
+        case ICON_STETHOSCOPE:
+            drawBitmap8x8(x, y, NOKIA_STETHOSCOPE, color);
+            break;
+        case ICON_SYRINGE:
+            drawBitmap8x8(x, y, NOKIA_SYRINGE, color);
+            break;
+        case ICON_MAIL:
+            drawBitmap8x8(x, y, NOKIA_MAIL, color);
+            break;
+        case ICON_STAR:
+            drawBitmap8x8(x, y, NOKIA_STAR, color);
+            break;
+        case ICON_POWER:
+            drawBitmap8x8(x, y, NOKIA_POWER, color);
+            break;
+        case ICON_USB:
+            drawBitmap8x8(x, y, NOKIA_USB, color);
+            break;
+        case ICON_LOCATION:
+            drawBitmap8x8(x, y, NOKIA_LOCATION, color);
+            break;
+        case ICON_LIGHT:
+            drawBitmap8x8(x, y, NOKIA_LIGHT, color);
+            break;
+        case ICON_OHM:
+            drawBitmap8x8(x, y, NOKIA_OHM, color);
+            break;
+        case ICON_PI:
+            drawBitmap8x8(x, y, NOKIA_PI, color);
+            break;
+        case ICON_SIGMA:
+            drawBitmap8x8(x, y, NOKIA_SIGMA, color);
+            break;
+        case ICON_INFINITY:
+            drawBitmap8x8(x, y, NOKIA_INFINITY, color);
             break;
     }
 }

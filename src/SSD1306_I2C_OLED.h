@@ -23,9 +23,6 @@
 // Core Display
 #include "ssd1306_core.hpp"
 
-// Type Definitions
-#include "ssd1306_types.hpp"
-
 // Configuration
 #include "ssd1306_config.hpp"
 

@@ -1,3 +1,4 @@
+#include <Arduino.h>
 #include "ssd1306_display.hpp"
 #include <cstring>
 
